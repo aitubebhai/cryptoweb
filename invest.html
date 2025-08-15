@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invest - Crypto Mutual Funds</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Invest in <span id="crypto-name"></span></h1>
+    </header>
+    <main>
+        <section class="investment-form">
+            <p>You are investing in <span id="crypto-name-2"></span>.</p>
+            <div class="form-group">
+                <label for="amount">Investment Amount (Minimum Rs. 500)</label>
+                <input type="number" id="amount" min="500" placeholder="Enter amount in INR">
+            </div>
+            <button id="pay-button">Pay with UPI</button>
+            <div id="payment-details" class="hidden">
+                <p>Please pay to the following UPI ID:</p>
+                <p class="upi-id">7584012550@ybl</p>
+                <p>After payment, please confirm below:</p>
+                <button id="confirm-payment-success">I have paid successfully</button>
+                <button id="confirm-payment-failure">Payment Failed</button>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Crypto Mutual Funds. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
